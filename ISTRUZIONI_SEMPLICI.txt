@@ -1,0 +1,43 @@
+WORLD FOOTBALL MANAGER 2027 - COME OTTENERE EXE E APK
+=====================================================
+
+Per generare i file installabili senza installare Android Studio o Node sul PC,
+puoi usare GitHub Actions (compilazione online). Serve un account GitHub gratuito.
+
+1) CREA IL REPOSITORY
+- Vai su https://github.com e accedi/crea un account.
+- Premi + in alto a destra > New repository.
+- Nome: World-Football-Manager-2027
+- Seleziona Private (consigliato), poi Create repository.
+
+2) CARICA I FILE
+- Estrai questo ZIP sul PC.
+- Apri il repository appena creato su GitHub.
+- Premi Add file > Upload files.
+- Trascina TUTTI i file e le cartelle che trovi dentro
+  World_Football_Manager_2027_MultiPlatform (non il solo ZIP).
+- Verifica che siano presenti le cartelle .github e www.
+- Premi Commit changes.
+
+3) CREA IL FILE WINDOWS (.EXE)
+- Apri la scheda Actions del repository.
+- A sinistra seleziona Build Windows installer.
+- Premi Run workflow e poi conferma con il pulsante verde.
+- Attendi che la compilazione finisca con il segno verde.
+- Apri la compilazione e scarica l'Artifact WFM2027-Windows-x64.
+- Estrai lo ZIP scaricato: contiene l'installer .exe.
+
+4) CREA L'APP ANDROID (.APK)
+- In Actions seleziona Build Android APK.
+- Premi Run workflow e conferma con il pulsante verde.
+- Attendi il segno verde, apri la compilazione e scarica
+  l'Artifact WFM2027-Android-debug.
+- Estrai lo ZIP: contiene app-debug.apk. Copialo sul telefono e aprilo.
+  Se richiesto, autorizza l'installazione da quella sorgente.
+
+IMPORTANTE
+- Avvia entrambi i workflow, uno alla volta.
+- Se compare una X rossa, mandami uno screenshot dell'errore e posso correggere
+  il progetto. Non condividere password o codici GitHub.
+- L'APK è una build debug per prova privata, non una release per Google Play.
+- Non sono ancora presenti installer .exe/.apk compilati dentro questo ZIP.

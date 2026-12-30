@@ -1,0 +1,30 @@
+{
+  "name": "world-football-manager-2027",
+  "productName": "World Football Manager 2027",
+  "version": "1.0.0",
+  "description": "World Football Manager 2027 - gioco manageriale calcistico per Windows e Android",
+  "private": true,
+  "main": "electron/main.cjs",
+  "scripts": {
+    "start:desktop": "electron-forge start",
+    "package:desktop": "electron-forge package",
+    "make:windows": "electron-forge make --platform=win32 --arch=x64",
+    "make:linux": "electron-forge make --platform=linux --arch=x64",
+    "android:init": "cap add android",
+    "android:sync": "cap sync android",
+    "android:open": "cap open android",
+    "check": "node scripts/check-project.mjs"
+  },
+  "dependencies": {
+    "@capacitor/core": "^8.0.0",
+    "electron-squirrel-startup": "^1.0.1"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^8.0.0",
+    "@capacitor/cli": "^8.0.0",
+    "@electron-forge/cli": "^7.8.3",
+    "@electron-forge/maker-squirrel": "^7.8.3",
+    "@electron-forge/maker-zip": "^7.8.3",
+    "electron": "^39.0.0"
+  }
+}
